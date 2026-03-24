@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Dashboard Kit</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="d-flex">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h5 class="logo px-4">Dashboard Kit</h5>
+
+      <nav>
+        <ul class="nav flex-column mt-4">
+          <li class="nav-item active">Overview</li>
+          <li class="nav-item"><a href="pages/tickets.html">Tickets</a></li>
+          <li class="nav-item">Ideas</li>
+          <li class="nav-item">Contacts</li>
+          <li class="nav-item">Agents</li>
+          <li class="nav-item">Articles</li>
+
+          <hr>
+
+          <li class="nav-item">Settings</li>
+          <li class="nav-item">Subscription</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main w-100">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <h4>Overview</h4>
+
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-search"></i>
+          <i class="bi bi-bell"></i>
+          <span>Jones Ferdinand</span>
+          <img src="https://i.pravatar.cc/40" class="rounded-circle" alt="Profile picture">
+        </div>
+      </header>
+
+      <!-- STATS -->
+      <section class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card stat">
+            <p>Unresolved</p>
+            <h2>60</h2>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card stat active">
+            <p>Overdue</p>
+            <h2>16</h2>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card stat">
+            <p>Open</p>
+            <h2>43</h2>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="card stat">
+            <p>On hold</p>
+            <h2>64</h2>
+          </article>
+        </div>
+      </section>
+
+      <!-- GRAPH + METRICS -->
+      <section class="row mt-4 g-3">
+        <div class="col-12 col-lg-8">
+          <article class="card p-4">
+            <h5>Today's trends</h5>
+            <canvas id="chart"></canvas>
+          </article>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <aside class="card p-4 metrics">
+            <div class="metric">
+              <p>Resolved</p>
+              <h4>449</h4>
+            </div>
+
+            <div class="metric">
+              <p>Received</p>
+              <h4>426</h4>
+            </div>
+
+            <div class="metric">
+              <p>Avg response time</p>
+              <h4>3h 8m</h4>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
